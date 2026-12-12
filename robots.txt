@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /.htaccess
+Disallow: /cgi-bin/
+
+Sitemap: https://YOUR-DOMAIN.com/sitemap.xml
