@@ -52,7 +52,7 @@ for **.NET MAUI** apps on **Android** and **Windows**.
 ## Install
 
 ```powershell
-dotnet add package FaceGuard --prerelease
+dotnet add package FaceGuard
 ```
 
 Targets `net11.0-android` and `net11.0-windows10.0.19041.0` (and plain `net11.0` for non-UI code). A package built
