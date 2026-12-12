@@ -3,4 +3,4 @@ Allow: /
 Disallow: /.htaccess
 Disallow: /cgi-bin/
 
-Sitemap: https://YOUR-DOMAIN.com/sitemap.xml
+Sitemap: https://faceguardlib.vercel.app/sitemap.xml
