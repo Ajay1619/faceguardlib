@@ -3,7 +3,9 @@
   "cleanUrls": true,
   "trailingSlash": false,
   "redirects": [
-    { "source": "/index.html", "destination": "/", "permanent": true }
+    { "source": "/index.html", "destination": "/", "permanent": true },
+    { "source": "/nuget", "destination": "https://www.nuget.org/packages/FaceGuard/", "permanent": false },
+    { "source": "/download", "destination": "https://www.nuget.org/packages/FaceGuard/", "permanent": false }
   ],
   "headers": [
     {

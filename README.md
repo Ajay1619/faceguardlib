@@ -1,5 +1,7 @@
 # FaceGuard
 
+[![NuGet](https://img.shields.io/nuget/v/FaceGuard.svg)](https://www.nuget.org/packages/FaceGuard/)
+
 On-device face registration and verification with anti-spoofing, device-integrity checks and optional geofencing,
 for **.NET MAUI** apps on **Android** and **Windows**.
 
@@ -54,6 +56,8 @@ for **.NET MAUI** apps on **Android** and **Windows**.
 ```powershell
 dotnet add package FaceGuard
 ```
+
+Package page: [FaceGuard on NuGet.org](https://www.nuget.org/packages/FaceGuard/).
 
 Targets `net11.0-android` and `net11.0-windows10.0.19041.0` (and plain `net11.0` for non-UI code). A package built
 with `-p:FaceGuardTargetNet10=true` also targets `net10.0-android` and `net10.0-windows10.0.19041.0`.
